@@ -76,6 +76,8 @@ export default class GitOps {
 		args.push(this.pDate(history));
 		let env = {};
 		env.GIT_COMMITTER_DATE = history.dt.toString().trim();
+		env.GIT_COMMITTER_NAME = "me";
+		env.GIT_COMMITTER_EMAIL = "wiki-to-git";
 
 		let result;
 		try {
